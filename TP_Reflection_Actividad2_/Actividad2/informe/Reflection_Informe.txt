@@ -1,0 +1,15 @@
+Reflection es una herramienta poderosa de Java que permite acceder y manipular clases, métodos y atributos durante la ejecución del programa. 
+Esto facilita la creación de frameworks, depuradores y sistemas dinámicos donde no se conoce de antemano qué clases se usarán.
+
+Sin embargo, tiene algunas desventajas. Puede afectar el rendimiento, ya que el acceso reflexivo a los objetos es más lento que las llamadas directas. 
+Además, puede representar un riesgo de seguridad, porque rompe el principio de encapsulamiento y permite acceder a datos privados.
+
+En este trabajo, se utilizó Reflection para:
+- Obtener los constructores de la clase Persona.
+- Instanciar un objeto sin usar el operador new.
+- Modificar atributos privados en tiempo de ejecución.
+- Invocar métodos dinámicamente.
+- Cambiar la visibilidad de un método.
+
+Conclusión:
+Reflection permite gran flexibilidad, pero debe usarse con precaución. En comparación con los records, los POJOs ofrecen más control, mientras que los records aportan inmutabilidad y sencillez. Comprender ambas alternativas es clave para modelar datos correctamente.

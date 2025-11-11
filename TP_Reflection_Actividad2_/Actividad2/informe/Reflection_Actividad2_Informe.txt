@@ -1,0 +1,12 @@
+En esta segunda actividad se refuerza el uso de la clase Reflection de Java. 
+Se aplicaron conceptos para instanciar objetos, acceder a atributos privados y 
+modificar valores en tiempo de ejecución. Además, se probó la invocación de 
+métodos privados, lo que demuestra el poder de esta herramienta.
+
+La principal ventaja de Reflection es su flexibilidad, permitiendo escribir código 
+que se adapta dinámicamente. Sin embargo, esto implica una pérdida de rendimiento 
+y posibles riesgos de seguridad, ya que se rompe el principio de encapsulamiento.
+
+Conclusión: Reflection es útil para escenarios controlados como frameworks o 
+herramientas de testing, pero debe utilizarse con precaución. Es recomendable 
+mantener un equilibrio entre flexibilidad y seguridad en el diseño del software.
